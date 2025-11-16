@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    background: #fff8ee;
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+.container {
+    background: #ffffff;
+    padding: 26px;
+    border-radius: 18px;
+    width: 380px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+    border: 3px solid #ffe1b3;
+}
+
+.header {
+    text-align: center;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #d98324;
+}
+
+.sub {
+    margin: 4px 0 20px;
+    color: #bb7b2f;
+}
+
+.label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #5c3d18;
+}
+
+input {
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ffd699;
+    border-radius: 10px;
+    background: #fff7ec;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #ffb347;
+    background: #fff3e3;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #ffa94d;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 4px 0 #e08a36;
+}
+
+button:hover {
+    background: #ff9526;
+    box-shadow: 0 3px 0 #c9742b;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.result {
+    background: #fff4e1;
+    margin-top: 22px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px dashed #ffcf8a;
+    font-size: 17px;
+    color: #6b451c;
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #b38b63;
+}
