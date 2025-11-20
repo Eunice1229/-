@@ -2,12 +2,14 @@
 const birthInput = document.getElementById("dogBirth");
 const calcBtn = document.getElementById("calcBtn");
 const resultDiv = document.getElementById("result");
+
+// localStorage 的 key 名稱
 const DOG_BIRTH_KEY = "dog-birth";
 
 // 2️⃣ 頁面載入時，把之前存的生日帶入
 const savedBirth = localStorage.getItem(DOG_BIRTH_KEY);
 if (savedBirth) {
-    birthInput.value = savedBirth;
+    birthInput.value = savedBirth;  // 將生日填回 input
 }
 
 // 3️⃣ 按下計算按鈕
@@ -18,7 +20,7 @@ calcBtn.addEventListener("click", function () {
         return;
     }
 
-    // 儲存到 localStorage
+    // ✅ 儲存到 localStorage
     localStorage.setItem(DOG_BIRTH_KEY, birth);
 
     // 計算狗狗年齡
